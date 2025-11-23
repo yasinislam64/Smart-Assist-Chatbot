@@ -1,0 +1,78 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hello", "Hi", "Hey", "Hi there", "Good morning", "Good afternoon", "What's up"],
+      "responses": [
+        "Hello! How can I help you explore businesses today?",
+        "Hi there! Looking for a business, leaving a review, or searching by community?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye"],
+      "responses": ["Goodbye! Come back soon to explore more businesses.", "Take care!"]
+    },
+    {
+      "tag": "search_business",
+      "patterns": [
+        "Find a business near me", "Search for a business", "Show me restaurants in New York",
+        "I want to find coffee shops", "Find by category", "Find by subcategory",
+        "Search by business name", "Search by owner", "Filter by community"
+      ],
+      "responses": [
+        "Sure! You can search by category, subcategory, city and state (U.S. only), business name, owner name, or community (African, Black, Caribbean, East Asian).",
+        "I can help you find businesses. You can filter by community, city/state (U.S. only), categories, or subcategories."
+      ]
+    },
+    {
+      "tag": "leave_review",
+      "patterns": [
+        "I want to leave a review", "How do I review a business?", "Submit feedback", "Rate a business",
+        "Write a review", "Give feedback on a business", "Add my review", "Leave a rating", "Post a review"
+      ],
+      "responses": [
+        "You can leave a review on any business page you visit.",
+        "Sure! Select a business and submit your review through the review section."
+      ]
+    },
+    {
+      "tag": "features",
+      "patterns": [
+        "What features does this app have?", "Tell me what I can do here", "List features", "App capabilities"
+      ],
+      "responses": [
+        "Ethoc allows you to search for businesses by name, owner name, category, and subcategory.",
+        "You can filter by city and state (U.S. only), and selecting a city automatically links the relevant state.",
+        "Community filters are available, such as African, Black, Caribbean, East Asian.",
+        "You can also leave reviews, explore business details, and use interactive dashboards for insights."
+      ]
+    },
+    {
+      "tag": "categories_info",
+      "patterns": [
+        "What categories are available?", "List all categories", "Show me categories", "Business types"
+      ],
+      "responses": [
+        "Categories include: Arts & Entertainment, Auto & AutoParts, Baby & Toddler, Business and Industrial, Clothing & Accessories, Education, Event Planning & Services, Food & Beverage, Furniture, Health & Beauty, Home & Garden, Hotels & Travel, Local Services, Office Supplies, Pet, Professional Services, Real estate, Religious & Ceremonial, Software, Sports, Toys & Games, Other."
+      ]
+    },
+    {
+      "tag": "subcategories_info",
+      "patterns": [
+        "Tell me subcategories", "What subcategories exist?", "Examples of subcategories"
+      ],
+      "responses": [
+        "Here are examples of subcategories: Arts & Entertainment includes Amusement park, Art gallery, Artist, Band, Bowling alley, Casino, Concert hall, Dance school, Dance studio, Karaoke bar, Live music venue, Museum, Performing arts theater, Recreation center, Theater, Tourist attraction. Auto & AutoParts includes Auto parts store, Car wash, Used car dealer. Baby & Toddler includes Baby store, Child care service, Preschool. Business and Industrial includes Accountant, Actuary, Architect, Bookkeeper, Contractor, Copy shop, Electrician, Fence contractor, Flooring contractor, General contractor, Handyman, HVAC contractor, Interior designer, Landscape architect, Lawn care service, Painter. Clothing & Accessories includes Boutique, Clothing store, Jewelry store, Shoe store. Education includes Adult education center, Art school, College or university, Community college, Driving school, Elementary school, High school, Language school, Music school, Preschool, Private school, Religious school, Technical or vocational school, Test preparation service, Tutor. Event Planning & Services includes Event planner. Food & Beverage includes Bagel shop, Bakery, Bar or pub, Barbecue restaurant, Breakfast restaurant, Bubble tea shop, Cafe, Coffee shop, Convenience store, Dessert shop, Donut shop, Food court, Food truck, Grocery store, Ice cream shop, Juice bar, Mediterranean restaurant. Furniture includes Furniture store. Health & Beauty includes Audiologist, Chiropractor, Dentist, Dermatologist, Doctor, Hair salon, Hearing aid store, Holistic practitioner, Hospital, Massage therapist, Medical laboratory, Mental health professional, Optometrist, Pharmacy, Physical therapist, Plastic surgeon, Spa, Wellness center, Yoga studio. Home & Garden includes Antique shop, Appliance repair service, Appliance store, Carpet installer, Hardware store. Hotels & Travel includes Bed and breakfast, Campground, Extended stay hotel, Hostel, Hotel, Motel, RV park, Taxi service, Towing service, Vacation rental. Local Services includes ATM, Community center, Courthouse, Dry cleaner, Fire station, Government office, Library, Post office, Utility company. Office Supplies includes Printing service. Pet includes Pet store, Veterinarian. Professional Services includes Attorney, Financial advisor, Financial planner, Insurance agent or broker, Investment advisor, Mortgage broker, Payroll service, Tax advisor, Title insurance company. Real estate includes Real estate agent, Title insurance company. Religious & Ceremonial includes Church or religious organization. Software includes None. Sports includes Fitness center, Golf course, Gym, Sporting goods store. Toys & Games includes Toy store, Video game store."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "Sorry, I didn't understand that. You can ask about finding businesses, leaving reviews, or categories.",
+        "I'm not sure I understand. Try asking about searching businesses, leaving reviews, or exploring categories and communities."
+      ]
+    }
+  ]
+}
